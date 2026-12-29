@@ -1,1 +1,0 @@
-# Lake-McConaughy-Boat-Ramp
